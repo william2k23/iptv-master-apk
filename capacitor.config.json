@@ -1,0 +1,12 @@
+{
+  "appId": "br.com.imperiow.iptvplayer",
+  "appName": "IPTV Master",
+  "webDir": "public",
+  "server": {
+    "url": "https://iptvpro.discloud.dev/player.html",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
